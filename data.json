@@ -1,0 +1,18 @@
+[
+    {
+        "id":"1",
+        "name":"divya",
+        "age":21
+    },
+    {
+        "id":"2",
+        "name":"Shaloni",
+        "age":21
+    },
+    {
+        "id":"3",
+        "name":"Sonali",
+        "age":22
+    }
+
+]
